@@ -42,7 +42,7 @@ Android music application and official APK releases.
 
 Our official application store, providing access to available downloads.
 
-🌐 https://dark-legion-store.dark-legion-production.workers.dev/
+🌐 https://dark-legion-store.dark-legion-production.workers.dev/?v=2
 
 Technology
 
