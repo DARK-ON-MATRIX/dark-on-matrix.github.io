@@ -4,157 +4,125 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#07111f">
-  <meta name="description" content="DARK LEGION PRODUCTION — portale ufficiale dei progetti e delle applicazioni.">
-  <title>DARK LEGION PRODUCTION | Official Portal</title>
+  <meta name="description" content="DARK LEGION PRODUCTION: portale ufficiale dei progetti e delle app per Android, Android Auto e Samsung Smart TV.">
+  <meta property="og:title" content="DARK LEGION PRODUCTION">
+  <meta property="og:description" content="Portale ufficiale: app per Android, Android Auto e Samsung Smart TV.">
+  <meta property="og:image" content="https://dark-on-matrix.github.io/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/dlp-icon.png">
+  <link rel="apple-touch-icon" href="assets/dlp-icon.png">
+  <title>DARK LEGION PRODUCTION | Portale ufficiale</title>
   <style>
-    :root {
-      --bg:#050b14; --panel:rgba(13,27,45,.86); --line:rgba(70,190,255,.25);
-      --cyan:#45d9ff; --blue:#398cff; --text:#eef7ff; --muted:#a9bdd1;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{
-      margin:0;color:var(--text);font-family:Inter,"Segoe UI",Arial,sans-serif;min-height:100vh;
-      background:radial-gradient(ellipse at 50% -10%,rgba(35,126,220,.27),transparent 48%),
-      radial-gradient(ellipse at 100% 55%,rgba(0,204,255,.09),transparent 35%),
-      linear-gradient(160deg,#07111f 0%,#03070e 58%,#071321 100%);
-    }
-    a{color:inherit}
-    .wrap{width:min(1120px,calc(100% - 36px));margin:0 auto}
-    header{padding:55px 0 40px;text-align:center}
-    .brand-logo{
-      width:104px;height:104px;object-fit:cover;border-radius:24px;margin:0 auto 19px;
-      border:1px solid rgba(69,217,255,.55);box-shadow:0 0 25px rgba(69,217,255,.3),0 0 65px rgba(57,140,255,.17)
-    }
+    :root{--bg:#050b14;--panel:rgba(13,27,45,.86);--line:rgba(70,190,255,.25);--cyan:#45d9ff;--blue:#398cff;--text:#eef7ff;--muted:#b3c1d4}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;color:var(--text);font-family:Inter,"Segoe UI",Arial,sans-serif;min-height:100vh;line-height:1.5;background:linear-gradient(160deg,#07111f 0%,#03070e 58%,#071321 100%)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:0 auto}
+    :focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
+    .top{position:sticky;top:0;z-index:5;background:#050b14ee;backdrop-filter:blur(12px);border-bottom:1px solid #17304d}
+    .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.14em;font-size:.95rem;color:var(--cyan)}
+    .brand img{width:38px;height:38px;border-radius:11px;border:1px solid #258cff}
+    .top nav{display:flex;gap:18px;color:var(--muted);font-size:.85rem}.top nav a:hover{color:#fff}
+    .hero-bg{background:linear-gradient(180deg,#050b14d0 0%,#050b149a 40%,#050b14 100%),url(assets/dlp-art.jpg) center 38%/cover no-repeat}
+    .hero{text-align:center;padding:38px 0 46px}
+    .hero img{width:min(380px,78%);height:auto;margin:0 auto 6px;display:block;filter:drop-shadow(0 12px 30px #168cff44)}
     .eyebrow{color:var(--cyan);letter-spacing:.28em;font-size:.72rem;font-weight:700;text-transform:uppercase}
-    h1{margin:13px 0 10px;font-size:clamp(2rem,6vw,4.1rem);line-height:1.04;letter-spacing:.055em;text-shadow:0 0 26px rgba(69,217,255,.23)}
-    .subtitle{color:var(--muted);font-size:clamp(.98rem,2vw,1.16rem);margin:0 auto;max-width:680px;line-height:1.7}
-    .rule{width:110px;height:2px;margin:26px auto 0;background:linear-gradient(90deg,transparent,var(--cyan),transparent)}
-    .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:22px 0 18px}
-    h2{margin:0;font-size:1.3rem;letter-spacing:.08em;text-transform:uppercase}
-    .section-head p{color:var(--muted);margin:7px 0 0;font-size:.9rem}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;padding-bottom:38px}
-    .card{
-      display:flex;align-items:flex-start;gap:19px;position:relative;overflow:hidden;min-height:205px;padding:22px;
-      border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(17,39,63,.94),var(--panel));
-      box-shadow:0 12px 34px rgba(0,0,0,.24);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease
-    }
-    .card:hover{transform:translateY(-4px);border-color:rgba(69,217,255,.62);box-shadow:0 16px 38px rgba(0,0,0,.35),0 0 25px rgba(35,157,255,.12)}
-    .card:before{content:"";position:absolute;width:170px;height:170px;right:-85px;top:-95px;border-radius:50%;background:rgba(42,160,255,.12);filter:blur(2px);pointer-events:none}
-    .app-icon{width:94px;height:94px;flex:0 0 94px;object-fit:cover;border-radius:19px;border:1px solid rgba(130,210,255,.28);box-shadow:0 5px 22px rgba(0,0,0,.35)}
-    .card-content{position:relative;z-index:1;min-width:0}
-    .tag{display:inline-block;color:var(--cyan);border:1px solid rgba(69,217,255,.3);border-radius:999px;padding:5px 10px;font-size:.66rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
-    .card h3{margin:13px 0 8px;font-size:1.12rem;letter-spacing:.025em}
-    .card p{margin:0;color:var(--muted);line-height:1.6;font-size:.91rem}
-    .actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:39px;padding:9px 13px;border-radius:9px;text-decoration:none;font-size:.82rem;font-weight:700;border:1px solid rgba(69,217,255,.4);color:#eafaff;background:rgba(33,130,220,.16);transition:background .2s ease,box-shadow .2s ease}
-    .btn:hover{background:rgba(33,160,255,.3);box-shadow:0 0 18px rgba(69,217,255,.15)}
-    .btn.primary{color:#03101b;background:linear-gradient(100deg,#57e4ff,#4a9cff);border:0}
-    .btn.primary:hover{background:linear-gradient(100deg,#9af0ff,#75b7ff)}
-    .private-card{border-color:rgba(160,180,205,.27);background:linear-gradient(145deg,rgba(22,31,46,.95),rgba(8,15,26,.94))}
-    .private-card .tag{color:#c4d2e3;border-color:rgba(180,200,225,.3)}
-    .private-label{display:inline-block;color:#d9e3ef;font-size:.68rem;font-weight:800;letter-spacing:.12em}
-    .store-banner{margin:0 0 48px;padding:27px 28px;border-radius:18px;text-align:center;border:1px solid rgba(69,217,255,.38);background:linear-gradient(110deg,rgba(22,91,157,.32),rgba(7,22,39,.88))}
-    .store-banner h2{color:var(--cyan);margin-bottom:9px}
-    .store-banner p{margin:0 auto 18px;color:var(--muted);line-height:1.6;max-width:680px}
-    footer{border-top:1px solid rgba(69,217,255,.18);padding:26px 0 32px;text-align:center;color:var(--muted);font-size:.83rem;line-height:1.8}
-    footer strong{display:block;color:var(--cyan);letter-spacing:.2em;font-size:.9rem}
-    footer span{color:#eaf8ff;font-weight:700;letter-spacing:.16em}
-    @media(max-width:720px){
-      header{padding:42px 0 32px}.grid{grid-template-columns:1fr;gap:13px}
-      .card{min-height:0;padding:18px;gap:15px}.app-icon{width:78px;height:78px;flex-basis:78px;border-radius:16px}
-      .section-head{display:block}.store-banner{padding:23px 18px}
-    }
-    @media(max-width:390px){.card{gap:12px;padding:15px}.app-icon{width:66px;height:66px;flex-basis:66px}.tag{font-size:.59rem}.card h3{font-size:1rem}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+    h1{margin:10px 0 10px;font-size:clamp(1.9rem,6vw,3.4rem);line-height:1.08}
+    h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 26px #168cff66}
+    .lead{color:var(--muted);font-size:1.05rem;max-width:620px;margin:0 auto 22px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 18px;border-radius:11px;font-size:.88rem;font-weight:800;border:1px solid rgba(69,217,255,.45);color:#eafaff;background:rgba(33,130,220,.16)}
+    .btn:hover{background:rgba(33,160,255,.3)}
+    .btn.primary{color:#03101b;background:linear-gradient(100deg,#57e4ff,#4a9cff);border:0}.btn.primary:hover{filter:brightness(1.1)}
+    .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+    .store{position:relative;display:block;margin:-6px 0 8px;border-radius:22px;overflow:hidden;border:1px solid rgba(69,217,255,.45);box-shadow:0 0 50px #168cff2e,0 18px 45px #0007}
+    .store img{display:block;width:100%;height:auto;min-height:230px;object-fit:cover}
+    .store .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:24px;background:linear-gradient(180deg,transparent 25%,#050b14f0 100%)}
+    .store h2{margin:0;font-size:1.5rem;color:var(--cyan)}.store p{margin:0 0 8px;color:#d4e4f5;max-width:560px}
+    .store .btn{align-self:flex-start}
+    section{padding:30px 0 10px}.head{text-align:center;margin-bottom:20px}
+    h2{margin:0 0 6px;font-size:1.5rem}.head p{margin:0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .card{--a:#3ddc84;display:flex;gap:18px;align-items:flex-start;padding:20px;border:1px solid var(--line);border-top:3px solid var(--a);border-radius:18px;background:linear-gradient(145deg,rgba(17,39,63,.94),var(--panel));box-shadow:0 12px 34px #0004}
+    .card.tv{--a:#3b9bff}.card.car{--a:#b98cff}.card.priv{--a:#65738b;background:linear-gradient(145deg,#171d2b,#0b111c)}
+    .card img{width:92px;height:92px;flex:0 0 92px;object-fit:cover;border-radius:18px;border:1px solid var(--a);box-shadow:0 5px 22px #0006}
+    .tag{color:var(--a);font-size:.8rem;font-weight:700}.card h3{margin:3px 0 6px;font-size:1.1rem}
+    .card p{margin:0;color:var(--muted);font-size:.92rem}.card .row{justify-content:flex-start;margin-top:14px}
+    .card .btn{min-height:38px;padding:8px 14px;font-size:.82rem}
+    .lbl{display:inline-block;border:1px solid #65738b;border-radius:99px;padding:4px 10px;color:#d4deed;font-size:.72rem;font-weight:800}
+    .support{display:flex;gap:14px;flex-wrap:wrap;max-width:720px;margin:auto}
+    .support a{flex:1 1 240px;display:flex;flex-direction:column;padding:16px 20px;border-radius:16px;border:1px solid #1d4f80;border-left:4px solid var(--c);background:linear-gradient(145deg,#102642,#0b1423)}
+    .support b{font-size:1.05rem}.support span{color:var(--muted);font-size:.88rem}.support a:hover{border-color:var(--c)}
+    footer{margin-top:40px;border-top:1px solid #168cff66;padding:26px 0 32px;text-align:center;color:var(--muted);font-size:.83rem;line-height:1.9;background:linear-gradient(180deg,#071326,#050b14)}
+    footer strong{display:block;color:#55bfff;letter-spacing:.2em}footer span{color:#8cecff;font-weight:800;letter-spacing:.3em}
+    @media(max-width:720px){.grid{grid-template-columns:1fr}.top nav{gap:12px;font-size:.78rem}.brand{font-size:.8rem}.brand img{width:34px;height:34px}.card{padding:16px;gap:14px}.card img{width:74px;height:74px;flex-basis:74px;border-radius:15px}.store .ov{padding:16px}.store h2{font-size:1.2rem}.store p{font-size:.9rem}.store img{min-height:260px}}
+    @media(max-width:390px){.card{flex-direction:column}.card img{width:110px;height:110px}.top nav a:nth-child(3){display:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
-  <header class="wrap">
-    <img class="brand-logo" src="assets/dark-legion-emblem.png" alt="Emblema DARK LEGION PRODUCTION">
-    <div class="eyebrow">Official Digital Projects</div>
-    <h1>DARK LEGION<br>PRODUCTION</h1>
-    <p class="subtitle">Il punto di riferimento ufficiale per i nostri progetti digitali e le applicazioni.</p>
-    <div class="rule"></div>
-  </header>
+<div class="top"><div class="wrap">
+  <a class="brand" href="#"><img src="assets/dlp-icon.png" alt="" width="38" height="38"><span>DARK LEGION</span></a>
+  <nav><a href="#store">Store</a><a href="#progetti">Progetti</a><a href="#supporto">Supporto</a></nav>
+</div></div>
 
-  <main class="wrap">
-    <section class="section-head">
-      <div><h2>I nostri progetti</h2><p>Esplora le applicazioni e raggiungi le rispettive pagine ufficiali.</p></div>
-    </section>
+<div class="hero-bg"><header class="wrap hero">
+  <img src="assets/dark-legion-logo-new.png" alt="DARK LEGION PRODUCTION" width="900" height="608">
+  <div class="eyebrow">Portale ufficiale</div>
+  <h1>Un solo marchio, <em>tanti progetti</em></h1>
+  <p class="lead">Le app DARK LEGION per smartphone, auto e Smart TV. Scarica dallo store ufficiale o scegli il tuo progetto.</p>
+  <div class="row"><a class="btn primary" href="https://dark-legion-store.dark-legion-production.workers.dev/">Apri lo Store</a><a class="btn" href="#progetti">Vedi i progetti</a></div>
+</header></div>
 
-    <section class="grid" aria-label="Progetti Dark Legion">
+<main class="wrap">
+  <a id="store" class="store" href="https://dark-legion-store.dark-legion-production.workers.dev/" aria-label="Apri DARK LEGION STORE">
+    <img src="assets/dark-legion-banner.jpg" alt="" loading="lazy">
+    <div class="ov"><h2>DARK LEGION STORE</h2><p>Tutte le app in un solo posto, con guide di installazione, novità e download diretti.</p><span class="btn primary">Entra nello Store</span></div>
+  </a>
+
+  <section id="progetti">
+    <div class="head"><h2>I nostri progetti</h2><p>Le app ufficiali, pronte da scaricare.</p></div>
+    <div class="grid">
       <article class="card">
-        <img class="app-icon" src="assets/logo-dlpontop-aurora.png" alt="Icona DLPonTOP Aurora Edition">
-        <div class="card-content">
-          <span class="tag">Android · Aurora Edition</span>
-          <h3>DLPonTOP AURORA EDITION</h3>
-          <p>L'edizione Aurora per Android. Scarica direttamente il file APK ufficiale.</p>
-          <div class="actions"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dlpontop-aurora-v1/DLPonTOP-3.8.5.apk">Scarica APK</a></div>
-        </div>
+        <img src="assets/logo-dlpontop-aurora.png" alt="Icona DLPonTOP Aurora Edition" loading="lazy">
+        <div><div class="tag">Android</div><h3>DLPonTOP Aurora Edition</h3>
+          <p>L'edizione più completa: Phone Connect, M3U, Xtream e MAG con EPG, cambio colore e sottotitoli.</p>
+          <div class="row"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dlpontop-aurora-v1/DLPonTOP-3.8.5.apk">Scarica APK</a><a class="btn" href="https://dark-legion-store.dark-legion-production.workers.dev/#app">Dettagli</a></div></div>
       </article>
-
       <article class="card">
-        <img class="app-icon" src="assets/logo-dlpontop-classic.png" alt="Icona DLPonTOP Classic">
-        <div class="card-content">
-          <span class="tag">Android · Classic</span>
-          <h3>DLPonTOP CLASSIC</h3>
-          <p>L'edizione classica di DLPonTOP per Android. Scarica direttamente il file APK.</p>
-          <div class="actions"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dlpontop-classic-v1/DlpOnTop-oldversion-1.9.apk">Scarica APK</a></div>
-        </div>
+        <img src="assets/logo-dlpontop-classic.png" alt="Icona DLPonTOP Classic" loading="lazy">
+        <div><div class="tag">Android</div><h3>DLPonTOP Classic</h3>
+          <p>La versione classica nello stile SIPTV, con menu dei gruppi a comparsa e colori per account e sezioni.</p>
+          <div class="row"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dlpontop-classic-v1/DlpOnTop-oldversion-1.9.apk">Scarica APK</a><a class="btn" href="https://dark-legion-store.dark-legion-production.workers.dev/#app">Dettagli</a></div></div>
       </article>
-
-      <article class="card">
-        <img class="app-icon" src="assets/logo-dlpontop-tizen.png" alt="Icona DLPonTOP Tizen">
-        <div class="card-content">
-          <span class="tag">Samsung Tizen</span>
-          <h3>DLPonTOP TIZEN</h3>
-          <p>Edizione per dispositivi Samsung Tizen. Scarica il pacchetto WGT dalla distribuzione ufficiale.</p>
-          <div class="actions"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dlpontop-tizen-blue-plus-v1/DLPonTOP-BLUE-EDITION-PLUS.wgt">Scarica WGT</a></div>
-        </div>
+      <article class="card tv">
+        <img src="assets/logo-dlpontop-tizen.png" alt="Icona DLPonTOP Tizen" loading="lazy">
+        <div><div class="tag">Samsung Smart TV</div><h3>DLPonTOP Tizen</h3>
+          <p>Per le Samsung Smart TV compatibili, con grafica curata e Phone Connect. Guida all'installazione nello store.</p>
+          <div class="row"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dlpontop-tizen-blue-plus-v1/DLPonTOP-BLUE-EDITION-PLUS.wgt">Scarica WGT</a><a class="btn" href="https://dark-legion-store.dark-legion-production.workers.dev/#install-tizen">Guida</a></div></div>
       </article>
-
-      <article class="card">
-        <img class="app-icon" src="assets/dark-music-logo.png" alt="Icona DARK MUSIC">
-        <div class="card-content">
-          <span class="tag">Android · Music</span>
-          <h3>DARK MUSIC</h3>
-          <p>Applicazione musicale per Android. Scarica direttamente il file APK ufficiale.</p>
-          <div class="actions">
-            <a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dark-music-v1.57/DARK-MUSIC-1.57.apk">Scarica APK</a>
-          </div>
-        </div>
+      <article class="card car">
+        <img src="assets/dark-music-logo.png" alt="Icona DARK MUSIC" loading="lazy">
+        <div><div class="tag">Android Auto</div><h3>DARK MUSIC</h3>
+          <p>La musica in auto: ricerca vocale, YouTube Music e SoundCloud, widget con copertina.</p>
+          <div class="row"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dark-music-v1.57/DARK-MUSIC.apk">Scarica APK</a><a class="btn" href="https://dark-legion-store.dark-legion-production.workers.dev/#auto-guide">Guida</a></div></div>
       </article>
-
-      <article class="card">
-        <img class="app-icon" src="assets/dark-legion-emblem.png" alt="Emblema DARK LEGION STORE">
-        <div class="card-content">
-          <span class="tag">Official Platform</span>
-          <h3>DARK LEGION STORE</h3>
-          <p>Il negozio ufficiale che raccoglie le applicazioni e i relativi collegamenti per il download.</p>
-          <div class="actions"><a class="btn primary" href="https://dark-legion-store.dark-legion-production.workers.dev/">Apri Store</a></div>
-        </div>
+      <article class="card priv">
+        <img src="assets/logo-dark-on-top.png" alt="Icona DARK ON TOP" loading="lazy">
+        <div><span class="lbl">Accesso riservato</span><h3>DARK ON TOP</h3>
+          <p>Progetto privato e separato, non disponibile al download pubblico.</p></div>
       </article>
+    </div>
+  </section>
 
-      <!-- Progetto personale: in fondo alla pagina e senza pulsanti o link di download -->
-      <article class="card private-card">
-        <img class="app-icon" src="assets/logo-dark-on-top.png" alt="Icona DARK ON TOP">
-        <div class="card-content">
-          <span class="private-label">PRIVATE PROJECT · ACCESSO RISERVATO</span>
-          <h3>DARK ON TOP</h3>
-          <p>Progetto Android personale e separato. Non è distribuito pubblicamente e non prevede download dal portale.</p>
-        </div>
-      </article>
-    </section>
+  <section id="supporto">
+    <div class="head"><h2>Supporto e community</h2><p>Hai un problema o una domanda? Scrivici, ti aiutiamo noi.</p></div>
+    <div class="support">
+      <a href="https://t.me/+TSmgpm1imv4gX1F2" target="_blank" rel="noopener noreferrer" style="--c:#2aabee"><b>Gruppo Telegram</b><span>Assistenza e novità in tempo reale</span></a>
+      <a href="https://www.facebook.com/share/g/1CB4E7m4jN/" target="_blank" rel="noopener noreferrer" style="--c:#1877f2"><b>Gruppo Facebook</b><span>Community e supporto</span></a>
+    </div>
+  </section>
+</main>
 
-    <section class="store-banner">
-      <h2>ONE BRAND. DIFFERENT PROJECTS.</h2>
-      <p>Ogni applicazione mantiene la propria identità, i propri file e il proprio sistema di distribuzione. Per assistenza e aggiornamenti, fai riferimento alle rispettive pagine ufficiali.</p>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap"><strong>DARK LEGION PRODUCTION</strong><span>ONLY THE BEST</span><div>© 2026 Dark Legion Production · Official Projects Portal</div></div>
-  </footer>
+<footer><div class="wrap"><strong>DARK LEGION PRODUCTION</strong><span>ONLY THE BEST</span><div>© 2026 Dark Legion Production</div></div></footer>
 </body>
 </html>
