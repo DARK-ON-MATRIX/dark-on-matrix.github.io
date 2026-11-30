@@ -49,12 +49,15 @@
     .card p{margin:0;color:var(--muted);font-size:.92rem}.card .row{justify-content:flex-start;margin-top:14px}
     .card .btn{min-height:38px;padding:8px 14px;font-size:.82rem}
     .lbl{display:inline-block;border:1px solid #65738b;border-radius:99px;padding:4px 10px;color:#d4deed;font-size:.72rem;font-weight:800}
+    .updates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .update{padding:17px 19px;border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:15px;background:linear-gradient(145deg,rgba(17,39,63,.94),var(--panel))}
+    .update b{display:block;color:var(--cyan);margin-bottom:4px}.update p{margin:0;color:var(--muted);font-size:.9rem}
     .support{display:flex;gap:14px;flex-wrap:wrap;max-width:720px;margin:auto}
     .support a{flex:1 1 240px;display:flex;flex-direction:column;padding:16px 20px;border-radius:16px;border:1px solid #1d4f80;border-left:4px solid var(--c);background:linear-gradient(145deg,#102642,#0b1423)}
     .support b{font-size:1.05rem}.support span{color:var(--muted);font-size:.88rem}.support a:hover{border-color:var(--c)}
     footer{margin-top:40px;border-top:1px solid #168cff66;padding:26px 0 32px;text-align:center;color:var(--muted);font-size:.83rem;line-height:1.9;background:linear-gradient(180deg,#071326,#050b14)}
     footer strong{display:block;color:#55bfff;letter-spacing:.2em}footer span{color:#8cecff;font-weight:800;letter-spacing:.3em}
-    @media(max-width:720px){.grid{grid-template-columns:1fr}.top nav{gap:12px;font-size:.78rem}.brand{font-size:.8rem}.brand img{width:34px;height:34px}.card{padding:16px;gap:14px}.card img{width:74px;height:74px;flex-basis:74px;border-radius:15px}.store .ov{padding:16px}.store h2{font-size:1.2rem}.store p{font-size:.9rem}.store img{min-height:260px}}
+    @media(max-width:720px){.grid,.updates{grid-template-columns:1fr}.top nav{gap:12px;font-size:.78rem}.brand{font-size:.8rem}.brand img{width:34px;height:34px}.card{padding:16px;gap:14px}.card img{width:74px;height:74px;flex-basis:74px;border-radius:15px}.store .ov{padding:16px}.store h2{font-size:1.2rem}.store p{font-size:.9rem}.store img{min-height:260px}}
     @media(max-width:390px){.card{flex-direction:column}.card img{width:110px;height:110px}.top nav a:nth-child(3){display:none}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
@@ -62,7 +65,7 @@
 <body>
 <div class="top"><div class="wrap">
   <a class="brand" href="#"><img src="assets/dlp-icon.png" alt="" width="38" height="38"><span>DARK LEGION</span></a>
-  <nav><a href="#store">Store</a><a href="#progetti">Progetti</a><a href="#supporto">Supporto</a></nav>
+  <nav><a href="#store">Store</a><a href="#progetti">Progetti</a><a href="#novita">Novità</a><a href="#supporto">Supporto</a></nav>
 </div></div>
 
 <div class="hero-bg"><header class="wrap hero">
@@ -84,15 +87,15 @@
     <div class="grid">
       <article class="card">
         <img src="assets/logo-dlpontop-aurora.png" alt="Icona DLPonTOP Aurora Edition" loading="lazy">
-        <div><div class="tag">Android</div><h3>DLPonTOP Aurora Edition</h3>
+        <div><div class="tag">Android · Versione 3.8.6</div><h3>DLPonTOP Aurora Edition</h3>
           <p>L'edizione più completa: Phone Connect, M3U, Xtream e MAG con EPG, cambio colore e sottotitoli.</p>
-          <div class="row"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dlpontop-aurora-v1/DLPonTOP-3.8.5.apk">Scarica APK</a><a class="btn" href="https://dark-legion-store.dark-legion-production.workers.dev/#app">Dettagli</a></div></div>
+          <div class="row"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/DLPonTOP-updates/releases/download/v3.8.6/app-release.apk">Scarica APK</a><a class="btn" href="https://dark-legion-store.dark-legion-production.workers.dev/#app">Dettagli</a></div></div>
       </article>
       <article class="card">
-        <img src="assets/logo-dlpontop-classic.png" alt="Icona DLPonTOP Classic" loading="lazy">
-        <div><div class="tag">Android</div><h3>DLPonTOP Classic</h3>
+        <img src="assets/logo-dlpontop-classic.png" alt="Icona DLPclassic" loading="lazy">
+        <div><div class="tag">Android · Versione 2.2.1</div><h3>DLPclassic</h3>
           <p>La versione classica nello stile SIPTV, con menu dei gruppi a comparsa e colori per account e sezioni.</p>
-          <div class="row"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dlpontop-classic-v1/DlpOnTop-oldversion-1.9.apk">Scarica APK</a><a class="btn" href="https://dark-legion-store.dark-legion-production.workers.dev/#app">Dettagli</a></div></div>
+          <div class="row"><a class="btn primary" href="https://github.com/DARK-ON-MATRIX/dark-legion-downloads/releases/download/dlpclassic-v2.2.1/DLPclassic.apk">Scarica APK</a><a class="btn" href="https://dark-legion-store.dark-legion-production.workers.dev/#app">Dettagli</a></div></div>
       </article>
       <article class="card tv">
         <img src="assets/logo-dlpontop-tizen.png" alt="Icona DLPonTOP Tizen" loading="lazy">
@@ -111,6 +114,14 @@
         <div><span class="lbl">Accesso riservato</span><h3>DARK ON TOP</h3>
           <p>Progetto privato e separato, non disponibile al download pubblico.</p></div>
       </article>
+    </div>
+  </section>
+
+  <section id="novita">
+    <div class="head"><h2>Ultime novità</h2><p>Gli aggiornamenti più recenti delle applicazioni Android.</p></div>
+    <div class="updates">
+      <article class="update"><b>DLPonTOP Aurora Edition · 3.8.6</b><p>Aggiornamento di manutenzione e documentazione riordinata. Le funzionalità già presenti restano disponibili.</p></article>
+      <article class="update"><b>DLPclassic · 2.2.1</b><p>Nuova versione pubblicata con nome DLPclassic e applicazione Android separata.</p></article>
     </div>
   </section>
 
