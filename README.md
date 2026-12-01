@@ -26,7 +26,7 @@ Personal Android project with its dedicated application and update system.
 
 Official Android application with dedicated releases and updates.
 
-📱 DLPonTOP CLASSIC
+📱 DLP CLASSIC
 
 Classic Android edition.
 
