@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "5.1",
+  "versionCode": 54,
+  "versionName": "5.2",
   "url": "https://dark-on-matrix.github.io/DarkOnTop.apk",
-  "note": "Dark on Top 5.1 - Blue Edition\n• Home più pulita: Live TV, Film, Serie TV e Preferiti sono nei grandi riquadri, il menu a sinistra tiene solo Cerca, Account e Phone Connect\n• Nuova Home: grandi riquadri colorati per Live TV, Film, Serie TV e Preferiti\n• Film e Serie: riga con minuti e secondi, tempo che manca e ora di fine, con barra da toccare per spostarti\n• Live: se un canale non parte prova da solo l'altro formato (.ts / .m3u8) e lo ricorda per tutta la lista\n• Nomi degli episodi più puliti, senza il nome della serie ripetuto\n• Errori più chiari: il messaggio mostra il codice del problema"
+  "note": "Dark on Top 5.2 - Blue Edition\n• Home: riquadri con icone per Live TV, Film, Serie TV e Preferiti\n• Aspetto e Testo ora è nella Home\n• Menu a sinistra più completo"
 }
