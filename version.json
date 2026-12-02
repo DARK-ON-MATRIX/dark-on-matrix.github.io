@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "5.3",
+  "versionCode": 56,
+  "versionName": "5.4",
   "url": "https://dark-on-matrix.github.io/DarkOnTop.apk",
-  "note": "Dark on Top 5.3 - Blue Edition\n• Canali recenti: l'ultimo canale che guardi torna a comparire nella Home\n• Colore tema: ora 9 colori da scegliere in Aspetto e Testo"
+  "note": "Dark on Top 5.4 - Blue Edition\n• Home rinnovata: schede grandi con icona, descrizione e numero di canali, film e serie\n• Sotto le schede: Canali, Film e Serie recenti\n• Tolta la scheda \"Che cosa guardiamo oggi?\" e menu a sinistra con scritte più corte"
 }
