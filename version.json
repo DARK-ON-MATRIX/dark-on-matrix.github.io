@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "5.4",
+  "versionCode": 57,
+  "versionName": "5.5",
   "url": "https://dark-on-matrix.github.io/DarkOnTop.apk",
-  "note": "Dark on Top 5.4 - Blue Edition\n• Home rinnovata: schede grandi con icona, descrizione e numero di canali, film e serie\n• Sotto le schede: Canali, Film e Serie recenti\n• Tolta la scheda \"Che cosa guardiamo oggi?\" e menu a sinistra con scritte più corte"
+  "note": "Dark on Top 5.5 - Blue Edition\n• Home: le schede grandi hanno ora un'immagine (Live, Film, Serie, Preferiti) e lo sfondo è più luminoso\n• Account Xtream: il server non è più precompilato, lo inserisci tu"
 }
