@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "5.6",
+  "versionCode": 59,
+  "versionName": "5.7",
   "url": "https://dark-on-matrix.github.io/DarkOnTop.apk",
-  "note": "Dark on Top 5.6 - Blue Edition\n• Canali Live: l'app usa ora il server reale dei canali indicato dal pannello Xtream, come fanno le altre app, e se non parte prova anche l'indirizzo inserito\n• Canali Live: se il pannello offre solo il formato .ts, parte subito in .ts senza tentativi a vuoto\n• L'app ricorda il server e il formato che funzionano per ogni account"
+  "note": "Dark on Top 5.7 - Blue Edition\n• Nuova opzione \"Usa User Agent\" per ogni account, come in IPTV Extreme: serve per le liste che lo richiedono\n• Puoi scrivere il User Agent oppure sceglierlo con il pulsante Seleziona (VLC, Chrome, IPTV Smarters, TiviMate, Kodi e altri)\n• Il User Agent si può impostare anche da telefono con Phone Connect\n• Vale per l'elenco canali, le immagini e la riproduzione dei canali"
 }
