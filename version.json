@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "5.5",
+  "versionCode": 58,
+  "versionName": "5.6",
   "url": "https://dark-on-matrix.github.io/DarkOnTop.apk",
-  "note": "Dark on Top 5.5 - Blue Edition\n• Home: le schede grandi hanno ora un'immagine (Live, Film, Serie, Preferiti) e lo sfondo è più luminoso\n• Account Xtream: il server non è più precompilato, lo inserisci tu"
+  "note": "Dark on Top 5.6 - Blue Edition\n• Canali Live: l'app usa ora il server reale dei canali indicato dal pannello Xtream, come fanno le altre app, e se non parte prova anche l'indirizzo inserito\n• Canali Live: se il pannello offre solo il formato .ts, parte subito in .ts senza tentativi a vuoto\n• L'app ricorda il server e il formato che funzionano per ogni account"
 }
