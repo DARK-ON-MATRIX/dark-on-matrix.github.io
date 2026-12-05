@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "5.7",
+  "versionCode": 60,
+  "versionName": "5.8",
   "url": "https://dark-on-matrix.github.io/DarkOnTop.apk",
-  "note": "Dark on Top 5.7 - Blue Edition\n• Nuova opzione \"Usa User Agent\" per ogni account, come in IPTV Extreme: serve per le liste che lo richiedono\n• Puoi scrivere il User Agent oppure sceglierlo con il pulsante Seleziona (VLC, Chrome, IPTV Smarters, TiviMate, Kodi e altri)\n• Il User Agent si può impostare anche da telefono con Phone Connect\n• Vale per l'elenco canali, le immagini e la riproduzione dei canali"
+  "note": "Dark on Top 5.8 - Blue Edition\n• Nuovo: puoi nascondere i gruppi che non ti interessano (per esempio Arabi o Pakistan) in Live, Film e Serie\n• Nuovo: puoi mettere i gruppi nell'ordine che vuoi, per esempio Italia per primo e poi Albania\n• Tieni premuto OK (o tocco lungo) su un gruppo per nasconderlo o spostarlo; Menu > Gestisci gruppi per vederli tutti\n• Parole da nascondere: scrivi per esempio arab, pakistan e spariscono anche i gruppi nuovi con quelle parole\n• I gruppi nascosti spariscono anche da Tutti, dalla ricerca e dal cambio canale; la lista del provider non viene toccata\n• Le impostazioni valgono per ogni account"
 }
