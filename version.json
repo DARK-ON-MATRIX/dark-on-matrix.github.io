@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "5.9",
+  "versionCode": 62,
+  "versionName": "5.9.1",
   "url": "https://dark-on-matrix.github.io/DarkOnTop.apk",
-  "note": "Dark on Top 5.9 - Blue Edition\n• Nuovo: guida programmi (EPG) da file XMLTV per le liste che non hanno la guida del provider\n• Account > Link EPG: incolla il link oppure premi Scegli paese (Italia, Albania, Germania, Francia e altri)\n• Se la lista M3U contiene già il link della guida, l'app lo usa da sola\n• Si può impostare anche da telefono con Phone Connect\n• La guida si scarica una volta ogni 6 ore e legge solo i canali della tua lista"
+  "note": "Dark on Top 5.9.1 - Blue Edition\n• Guida EPG: ora parte subito dopo il salvataggio dell'account, senza ricaricare la lista\n• Messaggi che dicono se la guida si sta scaricando, è pronta o non è riuscita\n• Più canali riconosciuti: l'abbinamento per nome funziona anche con la sigla davanti (per esempio IT: Rai 1) e quando il tvg-id del provider è diverso\n• Se la guida non riesce, si può riprovare con Aggiorna"
 }
