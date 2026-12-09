@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "5.9.2",
+  "versionCode": 64,
+  "versionName": "5.9.3",
   "url": "https://dark-on-matrix.github.io/DarkOnTop.apk",
-  "note": "Dark on Top 5.9.2 - Blue Edition\n• Nuova intro natalizia per le feste\n• Guida EPG: ora parte subito dopo il salvataggio dell'account, senza ricaricare la lista\n• Messaggi che dicono se la guida si sta scaricando, è pronta o non è riuscita\n• Più canali riconosciuti: l'abbinamento per nome funziona anche con la sigla davanti (per esempio IT: Rai 1) e quando il tvg-id del provider è diverso\n• Se la guida non riesce, si può riprovare con Aggiorna"
+  "note": "Dark on Top 5.9.3 - Blue Edition\n• Nuova intro natalizia per le feste, a schermo intero"
 }
